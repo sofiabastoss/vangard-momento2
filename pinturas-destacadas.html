@@ -1,0 +1,272 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+         integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" 
+         crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Vangard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a class="logo" href="#inicio" aria-label="Ir a Inicio">
+        <img src="imagenes/logo.png" alt="Logo de Vangard">
+      </a>
+
+      <!-- Desktop navigation -->
+      <nav class="desktop-nav" role="navigation" aria-label="Menú principal">
+          
+                <a href="index.html">Inicio</a>
+                   <a href="vanguardia-expresionista.html">La Vanguardia</a>
+                    <a href="pinturas-destacadas.html">Pinturas</a>
+                   <a href="otros.html">Otros</a>
+                    <a href="biografías.html">Biografías</a>
+                    <a href="contacto.html">Contacto</a>
+      </nav>
+      
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menú" id="hamburgerBtn">
+        <span class="box">
+          <span class="line l1"></span>
+          <span class="line l2"></span>
+          <span class="line l3"></span>
+        </span>
+      </button>
+    </div>
+
+    <!-- overlay -->
+    <div class="menu-overlay" id="menuOverlay" tabindex="-1" aria-hidden="true"></div>
+
+    <!-- mobile slide-in menu -->
+    <aside class="mobile-menu" id="mobile-menu" aria-hidden="true" role="menu" aria-label="Menú móvil">
+      <div class="mobile-top">
+        <div class="mobile-logo">
+          <img src="imagenes/logo.png" alt="Logo pequeño">
+          <strong style="color:#fff;font-weight:700">Vangard</strong>
+        </div>
+        
+      </div>
+
+     
+      <nav class="mobile-links" role="navigation" aria-label="Enlaces del menú">
+        <a href="index.html">Inicio</a>
+        <a href="vanguardia-expresionista.html">Vanguardia</a>
+        <a href="pinturas-destacadas.html">Pinturas</a>
+        <a href="biografías.html">Biografías</a>
+        <a href="otros.html">Otros</a>
+        <a href="contacto.html">Contactos</a>
+      </nav>
+
+      <div class="mobile-footer">
+        <div style="font-size:0.95rem;margin-top:10px">Síguenos para más inspiración</div>
+      </div>
+    </aside>
+  </header>
+   <!--banner-->
+       <section class="banner">
+        <h2 class="section-title">Pinturas Destacadas</h2>
+   
+    </section>
+
+<section id="contacto" class="contact-section">
+    <h2>Las pinturas que <i>hacen</i> al Expresionismo</h2>
+</section>
+    <div class="contenedor">
+        
+        <p class="seccion-descripcion">Explora nuestra galería de proyectos y haz clic para ver los detalles.</p>
+        
+
+        <div class="galeria-grid">
+            
+            <a href="articulo-1.html" class="galeria-item">
+                <img src="imagenes/presentacion-elgrito.webp" alt="Imagen del Proyecto 1">
+                <div class="galeria-overlay">
+                    <h3>«The Scream: de Edvard Munch»</h3>
+                    <p style="color: white;">Galería Nacional de Noruega, Oslo, Noruega</p>
+                </div>
+            </a>
+
+            <a href="articulos/articulo-1.html" class="galeria-item">
+                <img src="imagenes/presentacion-mujerconbolsa.jpg" alt="Imagen del Proyecto 2">
+                <div class="galeria-overlay">
+                    <h3>«Mujer con bolsa: de Rottluff»</h3>
+                    <p style="color: white;">Galería Nacional de Noruega, Oslo, Noruega</p>
+                </div>
+            </a>
+
+               <a href="articulos/articulo-1.html" class="galeria-item">
+                <img src="imagenes/presentacion-autorretrato.jpg" alt="Imagen del Proyecto 3">
+                <div class="galeria-overlay">
+                    <h3>«Autorretrato con Physalis: Egon Schiele»</h3>
+                    <p style="color: white;"> Museo Leopold</p>
+                </div>
+            </a>
+
+            <a href="articulos/articulo-1.html" class="galeria-item">
+                <img src="imagenes/elbeso-edvardmunch.jpg" alt="Imagen del Proyecto 4">
+                <div class="galeria-overlay">
+                    <h3>«El Beso: Edvard Munch»</h3>
+                    <p style="color: white;"> Museo Munch</p>
+                </div>
+            </a>
+
+             <a href="articulos/articulo-1.html" class="galeria-item">
+                <img src="imagenes/presentacion-death.jpg" alt="Imagen del Proyecto 5">
+                <div class="galeria-overlay">
+                    <h3>«Death in the sickroom: Edvard Munch»</h3>
+                   <p style="color: white;"> Museo Munch</p>
+                </div>
+            </a>
+              <a href="articulos/articulo-1.html" class="galeria-item">
+                <img src="imagenes/presentacion-thesickchild.jpg" alt="Imagen del Proyecto 6">
+                <div class="galeria-overlay">
+                    <h3>«The Sick Child (later): Edvard Munch»</h3>
+                   <p style="color: white;"> Museo Munch</p>
+                </div>
+            </a>
+            <a href="articulos/articulo-1.html" class="galeria-item">
+                <img src="imagenes/presentacion-diebrucke.jpg" alt="Imagen del Proyecto 7">
+                <div class="galeria-overlay">
+                    <h3>«Die Brücke: Otto Mueller, Kirchner, Heckel, Schmidt-Rottluff. Ernst Ludwig Kirchner»</h3>
+                   <p style="color: white;"> Museo Ludwig</p>
+                </div>
+            </a>
+
+            <a href="articulos/articulo-1.html" class="galeria-item">
+                <img src="imagenes/kirchner-street-berlin.jpg" alt="Imagen del Proyecto 8">
+                <div class="galeria-overlay">
+                    <h3>«Street, Berlin: Ernst Ludwig Kirchner, 1913»</h3>
+                   <p style="color: white;"> Museo MoMA</p>
+                </div>
+            </a>
+
+              <a href="articulo-1.html" class="galeria-item">
+                <img src="imagenes/presentacion-kandinsky-improvisacion28.webp" alt="Imagen del Proyecto 9">
+                <div class="galeria-overlay">
+                    <h3>«The destiny of animals: Vasily Kandinsky, 1912»</h3>
+                   <p style="color: white;"> Museo Guggenheim</p>
+                </div>
+            </a>
+
+             <a href="articulo-1.html" class="galeria-item">
+                <img src="imagenes/Dance-Around-the-Golden-Calf-Nolde-Emil-1910-2.jpg" alt="Imagen del Proyecto 10">
+                <div class="galeria-overlay">
+                    <h3>«Dance Around the Golden Calf: Emil Nolde, 1910»</h3>
+                   <p style="color: white;"> Museo Neue Pinakothek</p>
+                </div>
+            </a>
+
+             <a href="articulo-1.html" class="galeria-item">
+                <img src="imagenes/die-windsbraut-miguel-calvo-santos.webp" alt="Imagen del Proyecto 11">
+                <div class="galeria-overlay">
+                    <h3>«Die Windsbraut: Miguel Calvo Santos, 1914»</h3>
+                   <p style="color: white;"> Museo Neue Pinakothek</p>
+                </div>
+            </a>
+
+                <a href="articulo-1.html" class="galeria-item">
+                <img src="imagenes/Self-Portrait-in-Tuxedo-Beckmann-Max-1927-2.jpg" alt="Imagen del Proyecto 12">
+                <div class="galeria-overlay">
+                    <h3>«Self-Portrait in Tuxedo: Max Beckmann, 1927»</h3>
+                   <p style="color: white;"> Museo Neue Pinakothek</p>
+                </div>
+            </a>
+
+        </div>
+
+      
+
+        </div>
+    </div>
+</section>
+
+
+
+    </main>
+
+    <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo"> 
+ 
+  <div class="footer-bottom">
+    (Copyright Mark) 2025 Vangard. All rights reserved.
+  </div>
+ 
+</footer>
+
+
+
+
+
+    
+  <script>
+    /* ----------------
+       Mobile hamburger toggle + overlay + accessibility
+       ---------------- */
+    (function(){
+      const hamburger = document.getElementById('hamburgerBtn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const overlay = document.getElementById('menuOverlay');
+      const body = document.body;
+
+      function openMenu(){
+        hamburger.classList.add('is-active');
+        hamburger.setAttribute('aria-expanded','true');
+        mobileMenu.classList.add('open');
+        mobileMenu.setAttribute('aria-hidden','false');
+        overlay.classList.add('active');
+        overlay.style.display = 'block';
+        body.classList.add('no-scroll');
+        // small timeout to allow opacity transition
+        setTimeout(()=> overlay.style.opacity = '1', 10);
+      }
+      function closeMenu(){
+        hamburger.classList.remove('is-active');
+        hamburger.setAttribute('aria-expanded','false');
+        mobileMenu.classList.remove('open');
+        mobileMenu.setAttribute('aria-hidden','true');
+        overlay.classList.remove('active');
+        overlay.style.opacity = '0';
+        setTimeout(()=> overlay.style.display = '', 220);
+        body.classList.remove('no-scroll');
+      }
+
+      hamburger.addEventListener('click', ()=> {
+        const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+        if(expanded) closeMenu(); else openMenu();
+      });
+
+      // close when clicking overlay
+      overlay.addEventListener('click', closeMenu);
+
+      // close on ESC
+      window.addEventListener('keydown', (e) => {
+        if(e.key === 'Escape') closeMenu();
+      });
+
+      // Close menu when a mobile link is clicked (and smooth scroll will still run)
+      mobileMenu.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', () => {
+          closeMenu();
+        });
+      });
+
+      // Ensure menu hidden if user resizes to desktop
+      window.addEventListener('resize', () => {
+        if(window.innerWidth > 720) {
+          closeMenu();
+        }
+      });
+    })();
+    </script>
+  
+    
+</body>
+</html>
